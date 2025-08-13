@@ -1,0 +1,9 @@
+[
+  {"mainWord":"Film Şeridi","forbiddenWords":["Sahne","Yönetmen","Kamera","Oyuncu","Senaryo"]},
+  {"mainWord":"Oscar","forbiddenWords":["Akademi","Ödül","Altın","Heykel","Tören"]},
+  {"mainWord":"Fragman","forbiddenWords":["Tanıtım","Kısa","Önizleme","Sinema","Yayın"]},
+  {"mainWord":"Popcorn","forbiddenWords":["Mısır","Sinema","Tereyağı","Kova","Tuzlu"]},
+  {"mainWord":"Vizyon","forbiddenWords":["Gösterim","Tarih","Sinemada","Yeni","Film"]}
+]
+
+

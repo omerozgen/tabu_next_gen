@@ -1,0 +1,14 @@
+[
+  {"mainWord":"Doktor","forbiddenWords":["Hastane","Hasta","Muayene","Reçete","Steteskop"]},
+  {"mainWord":"Öğretmen","forbiddenWords":["Sınıf","Öğrenci","Tahta","Ders","Not"]},
+  {"mainWord":"Mühendis","forbiddenWords":["Proje","Teknik","Plan","Hesap","Tasarım"]},
+  {"mainWord":"Avukat","forbiddenWords":["Mahkeme","Dava","Hakim","Müvekkil","Kanun"]},
+  {"mainWord":"Aşçı","forbiddenWords":["Mutfak","Tarif","Yemek","Bıçak","Tencere"]},
+  {"mainWord":"Hemşire","forbiddenWords":["Serum","İğne","Hasta","Bakım","Hastane"]},
+  {"mainWord":"Mimar","forbiddenWords":["Bina","Çizim","Plan","Proje","Maketi"]},
+  {"mainWord":"Pilot","forbiddenWords":["Uçak","Kokpit","Uçuş","Kule","Havaalanı"]},
+  {"mainWord":"Polis","forbiddenWords":["Asayiş","Telsiz","Devriye","Karakol","Ekip"]},
+  {"mainWord":"Çiftçi","forbiddenWords":["Tarla","Ekin","Traktör","Hasat","Toprak"]}
+]
+
+

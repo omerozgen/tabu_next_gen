@@ -1,0 +1,9 @@
+[
+  {"mainWord":"Nota","forbiddenWords":["Müzik","Ses","Do","Re","Mi"]},
+  {"mainWord":"Gitar","forbiddenWords":["Tel","Akor","Klasik","Akustik","Elektrik"]},
+  {"mainWord":"Davul","forbiddenWords":["Ritim","Baget","Perküsyon","Bateri","Zil"]},
+  {"mainWord":"Piyanist","forbiddenWords":["Klavye","Tuğ","Konser","Çalmak","Üflemeli"]},
+  {"mainWord":"Sahne","forbiddenWords":["Konser","Işık","Sanatçı","Mikrofon","Seyirci"]}
+]
+
+

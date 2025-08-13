@@ -1,0 +1,8 @@
+[
+  {"mainWord":"İskender","forbiddenWords":["Bursa","Döner","Tereyağı","Yoğurt","Pide"]},
+  {"mainWord":"Künefe","forbiddenWords":["Hatay","Peynir","Şerbet","Tel","Tatlı"]},
+  {"mainWord":"Kokoreç","forbiddenWords":["Sakatat","Ekmek","Baharat","Gece","Midye"]},
+  {"mainWord":"Gözleme","forbiddenWords":["Açık Hava","Sac","Peynir","Ispanak","Köy"]},
+  {"mainWord":"Çiğ köfte","forbiddenWords":["Urfa","Acı","Marul","Dürüm","Nar ekşisi"]}
+]
+

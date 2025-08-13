@@ -1,0 +1,14 @@
+[
+  {"mainWord":"Kedi","forbiddenWords":["Miyav","Tüy","Kum","Evcil","Pati"]},
+  {"mainWord":"Köpek","forbiddenWords":["Havla","Tasması","Sadık","Kuyruk","Gezdirme"]},
+  {"mainWord":"Aslan","forbiddenWords":["Orman","Kükreme","Yele","Vahşi","Afrika"]},
+  {"mainWord":"Fil","forbiddenWords":["Hortum","Büyük","Kulak","Afrika","Asya"]},
+  {"mainWord":"Kuş","forbiddenWords":["Kanat","Uçmak","Yuva","Cıvıltı","Tüy"]},
+  {"mainWord":"Balık","forbiddenWords":["Yüzmek","Akvaryum","Solungaç","Deniz","Kılçık"]},
+  {"mainWord":"Kurt","forbiddenWords":["Uluma","Sürü","Orman","Vahşi","Gri"]},
+  {"mainWord":"Ayı","forbiddenWords":["Kış Uykusu","Bal","Orman","Koca","Yavrusu"]},
+  {"mainWord":"At","forbiddenWords":["Nal","Koşu","Eyer","Binmek","Kuyruk"]},
+  {"mainWord":"Timsah","forbiddenWords":["Nehir","Deri","Diş","Sürüngen","Güçlü"]}
+]
+
+

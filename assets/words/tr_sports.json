@@ -1,0 +1,6 @@
+[
+  {"mainWord":"Güreş","forbiddenWords":["Yağlı","Kırkpınar","Pehlivan","Minder","Rakip"]},
+  {"mainWord":"Hentbol","forbiddenWords":["Kaleci","Yedi metre","Top","Faul","Saha"]},
+  {"mainWord":"Atletizm","forbiddenWords":["Koşu","Atlama","Atma","Pist","Maraton"]}
+]
+

@@ -1,0 +1,9 @@
+[
+  {"mainWord":"Yapay Zeka","forbiddenWords":["Algoritma","Veri","Model","Makine","Öğrenme"]},
+  {"mainWord":"Bulut","forbiddenWords":["Sunucu","Depolama","AWS","Azure","Google"]},
+  {"mainWord":"Akıllı Telefon","forbiddenWords":["Ekran","Uygulama","Kamera","iOS","Android"]},
+  {"mainWord":"Wi-Fi","forbiddenWords":["Kablosuz","Ağ","Modem","Şifre","Sinyal"]},
+  {"mainWord":"Kod","forbiddenWords":["Program","Yazılım","Hata","Derleme","Dil"]}
+]
+
+
